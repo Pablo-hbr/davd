@@ -90,7 +90,6 @@ GRUPOS_FACTORES = {
 # --- Niveles de riesgo a 10 años (cortes clásicos de las escalas Framingham) -----
 UMBRAL_MODERADO = 0.10
 UMBRAL_ALTO = 0.20
-COLORES_NIVEL = {"bajo": "#2e7d32", "moderado": "#ef8f00", "alto": "#c62828"}
 
 # Rango de edad presente en los datos de entrenamiento.
 EDAD_MIN_MODELO = 32

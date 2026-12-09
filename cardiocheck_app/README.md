@@ -4,6 +4,8 @@
 
 Proyecto de la asignatura *Desarrollo de Aplicaciones para la Visualización de Datos* (DAVD, curso 2026-2027) · Pablo Hebrero
 
+**Demo:** [davd-234a.onrender.com](https://davd-234a.onrender.com/) (en el plan gratuito de Render tarda ~1 minuto en arrancar si lleva tiempo sin visitas)
+
 La persona usuaria responde a unas preguntas desde el móvil (unos 2 minutos, sin análisis médicos). Un modelo de
 *machine learning* entrenado con el **Framingham Heart Study** estima su probabilidad de sufrir un evento coronario
 (infarto, angina o muerte coronaria) en los próximos 10 años. La app la traduce a un nivel de riesgo, muestra

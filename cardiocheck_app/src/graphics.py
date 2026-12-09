@@ -11,7 +11,6 @@ from src.formato import num
 
 # Paleta (coherente con assets/style.css)
 ROJO = "#e11d48"
-ROJO_OSCURO = "#9f1239"
 TINTA = "#0f172a"
 GRIS = "#64748b"
 REJILLA = "#eef2f6"

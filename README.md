@@ -11,6 +11,8 @@ Repositorio de la asignatura DAVD (curso 2026-2027).
 
 ## CardioCheck
 
+**Demo:** [davd-234a.onrender.com](https://davd-234a.onrender.com/)
+
 El usuario responde a unas preguntas desde el móvil (edad, sexo, peso, tabaco, hipertensión, diabetes…) y la app
 devuelve su probabilidad de sufrir un evento coronario en 10 años, un nivel de riesgo (bajo / moderado / alto), los
 factores que más han influido y recomendaciones.
